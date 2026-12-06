@@ -233,4 +233,10 @@ Do not cite this README as evidence for numerical model performance; report the 
 
 ## License
 
-No license information was provided in the supplied notebook. Add a `LICENSE` file and update this section before distributing the project publicly.
+This project is licensed under the **MIT License**.
+
+Copyright (c) 2026 Pretam Das.
+
+The MIT License permits use, copying, modification, merging, publishing, distribution, sublicensing, and sale of copies of the software, provided that the copyright notice and permission notice are included in all copies or substantial portions of the software.
+
+See the [`LICENSE`](LICENSE) file in the repository root for the complete license text.
